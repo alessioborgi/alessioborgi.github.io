@@ -9,6 +9,7 @@ venue: "NeurReps Workshop @ NeurIPS 2026 - Symmetry and Geometry in Neural Repre
 paperurl: "https://arxiv.org/abs/2409.08036"
 bibtexurl: "https://arxiv.org/bibtex/2409.08036"
 codeurl: "https://github.com/alessioborgi/Heterogeneous-Sheaf-Neural-Networks"
+posterurl: "/files/HetSheaf/HetSheaf_Poster.pdf"
 citation: 'Braithwaite, L.; Borgi, A.; Onorato, G.; Tarantelli, K.; Restuccia, F.; Silvestri, F.; Liò, P. (2026). "Heterogeneous Sheaf Neural Networks." <i>NeurIPS 2026 Workshop on Symmetry and Geometry in Neural Representations (NeurReps)</i>. arXiv:2409.08036.'
 webpageurl: "/publications/2024-09-12-heterogeneous-sheaf-neural-networks/"
 blogurl: "/blog/sheaf/hetsheaf-paper/"
@@ -30,3 +31,4 @@ We introduce **HetSheaf**, a framework that uses cellular sheaves to handle hete
 - 🏛️ **Venue:** NeurIPS 2026 Workshop on Symmetry and Geometry in Neural Representations (NeurReps)
 - 📄 **ArXiv:** [https://arxiv.org/abs/2409.08036](https://arxiv.org/abs/2409.08036)
 - 🧾 **BibTeX:** [https://arxiv.org/bibtex/2409.08036](https://arxiv.org/bibtex/2409.08036)
+- 🪧 **Poster:** [View the HetSheaf poster (PDF)](/files/HetSheaf/HetSheaf_Poster.pdf)

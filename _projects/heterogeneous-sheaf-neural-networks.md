@@ -40,5 +40,6 @@ Hydra configurations define datasets, models, trainers, callbacks, and logging. 
 
 - [GitHub repository](https://github.com/alessioborgi/Heterogeneous-Sheaf-Neural-Networks)
 - [Paper on arXiv](https://arxiv.org/abs/2409.08036)
+- [View poster (PDF)](/files/HetSheaf/HetSheaf_Poster.pdf)
 - [Detailed paper page](/publications/2024-09-12-heterogeneous-sheaf-neural-networks/)
 

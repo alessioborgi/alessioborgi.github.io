@@ -59,7 +59,9 @@ toc_label: "Contents"
   <strong>Paper:</strong> "Heterogeneous Sheaf Neural Networks" &nbsp;·&nbsp; arXiv:2409.08036<br>
   <strong>Authors:</strong> L. Braithwaite, <em>A. Borgi</em>, G. Onorato, K. Tarantelli, F. Restuccia, F. Silvestri, P. Liò<br>
   <strong>Venue:</strong> NeurReps Workshop @ NeurIPS 2026 (accepted) &nbsp;·&nbsp;
-  <a href="https://arxiv.org/abs/2409.08036" target="_blank" rel="noopener">📄 Read the paper</a>
+  <a href="https://arxiv.org/abs/2409.08036" target="_blank" rel="noopener">📄 Read the paper</a> &nbsp;·&nbsp;
+  <a href="https://github.com/alessioborgi/Heterogeneous-Sheaf-Neural-Networks" target="_blank" rel="noopener">💻 Code</a> &nbsp;·&nbsp;
+  <a href="/files/HetSheaf/HetSheaf_Poster.pdf" target="_blank" rel="noopener">🪧 View poster (PDF)</a>
 </div>
 
 <div class="paper-preview">

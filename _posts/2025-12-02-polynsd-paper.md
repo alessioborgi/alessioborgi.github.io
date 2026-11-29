@@ -76,8 +76,10 @@ toc_label: "Contents"
 <div class="paper-meta">
   <strong>Paper:</strong> "Polynomial Neural Sheaf Diffusion" &nbsp;·&nbsp; arXiv:2512.00242<br>
   <strong>Authors:</strong> <em>A. Borgi</em>, F. Silvestri, P. Liò<br>
-  <strong>Venue:</strong> arXiv preprint, 2025 &nbsp;·&nbsp;
-  <a href="https://arxiv.org/abs/2512.00242" target="_blank" rel="noopener">📄 Read the paper</a>
+  <strong>Venue:</strong> Transactions on Machine Learning Research (TMLR), accepted in 2026 &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2512.00242" target="_blank" rel="noopener">📄 Read the paper</a> &nbsp;·&nbsp;
+  <a href="https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion" target="_blank" rel="noopener">💻 Code</a> &nbsp;·&nbsp;
+  <a href="/files/LoG_2026/PolyNSD_Poster_LoG.pdf" target="_blank" rel="noopener">🪧 View poster (PDF)</a>
 </div>
 
 <div class="paper-preview">

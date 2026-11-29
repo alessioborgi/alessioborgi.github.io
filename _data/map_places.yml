@@ -9,6 +9,22 @@
   note: "Where it All Starts."
 
 ################################ STUDY ################################
+- name: "Shanghai"
+  subtitle: "Shanghai Normal University Visiting Research"
+  type: "study"
+  lat: 31.2304
+  lng: 121.4737
+  date: "October–November 2026"
+  note: "Shanghai Normal University, Shanghai, China 🇨🇳. Research visit under the supervision of Prof. Ling Guo."
+
+- name: "Jinhua"
+  subtitle: "Zhejiang Normal University Visiting Research"
+  type: "study"
+  lat: 29.0792
+  lng: 119.6474
+  date: "October–November 2026"
+  note: "Zhejiang Normal University, Jinhua, China 🇨🇳. Research visit under the supervision of Prof. Ming Li."
+
 - name: "Sapienza University of Rome"
   subtitle: "BSc Applied Computer Science & Artificial Intelligence & MSc Artificial Intelligence & Robotics."
   type: "study"

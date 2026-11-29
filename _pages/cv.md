@@ -283,6 +283,24 @@ redirect_from:
     <div class="cv-tl">
 
       <div class="cv-tl-item">
+        <div class="cv-tl-period">October – November 2026</div>
+        <div class="cv-tl-title">Visiting Research, Shanghai Normal University</div>
+        <div class="cv-tl-org">🇨🇳 Shanghai, China</div>
+        <div class="cv-tl-body">
+          <p><strong>Supervisor:</strong> Prof. Ling Guo</p>
+        </div>
+      </div>
+
+      <div class="cv-tl-item">
+        <div class="cv-tl-period">October – November 2026</div>
+        <div class="cv-tl-title">Visiting Research, Zhejiang Normal University</div>
+        <div class="cv-tl-org">🇨🇳 Jinhua, China</div>
+        <div class="cv-tl-body">
+          <p><strong>Supervisor:</strong> Prof. Ming Li</p>
+        </div>
+      </div>
+
+      <div class="cv-tl-item">
         <div class="cv-tl-period">June – July 2025</div>
         <div class="cv-tl-title">Space Robotics, Tohoku University, Space Robotics Lab</div>
         <div class="cv-tl-org">🇯🇵 Sendai, Japan</div>
