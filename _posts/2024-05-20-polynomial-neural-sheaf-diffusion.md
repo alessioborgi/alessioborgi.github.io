@@ -23,7 +23,7 @@ toc_label: "Contents"
 
 {% include paper-preview.html paper="polynsd" %}
 
-**Publication update:** PolyNSD has been accepted in *Transactions on Machine Learning Research (TMLR)* (2026). [Code](https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion) · [Poster (PDF)](/files/LoG_2026/PolyNSD_Poster_LoG.pdf).
+**Publication update:** PolyNSD has been published in *Transactions on Machine Learning Research (TMLR)* (2026). [Code](https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion) · [Poster (PDF)](/files/LoG_2026/PolyNSD_Poster_LoG.pdf).
 {% include figure image_path="/images/blog/sheaf/bodnar2022_nsd.png" alt="Neural Sheaf Diffusion, from Bodnar et al. (2022)" caption="Background: Neural Sheaf Diffusion (Bodnar et al., 2022), the sheaf structure and fixed diffusion step that PolyNSD builds on. The polynomial spectral filters discussed in this post are not part of this work; they are the later contribution described below." %}
 
 
@@ -155,7 +155,7 @@ PolyNSD combines the topological richness of cellular sheaves with the spectral 
 
 ## References
 
-- Borgi, A., Silvestri, F., & Liò, P. (2026). [Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves](https://arxiv.org/abs/2512.00242). *Transactions on Machine Learning Research (TMLR)*, accepted. arXiv:2512.00242 (PolyNSD: degree-$$K$$ polynomial propagation on a normalised sheaf Laplacian, evaluated by a three-term recurrence on a spectrally rescaled operator, with a convex mixture of orthogonal-polynomial basis responses).
+- Borgi, A., Silvestri, F., & Liò, P. (2026). [Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves](https://arxiv.org/abs/2512.00242). *Transactions on Machine Learning Research (TMLR)*. arXiv:2512.00242 (PolyNSD: degree-$$K$$ polynomial propagation on a normalised sheaf Laplacian, evaluated by a three-term recurrence on a spectrally rescaled operator, with a convex mixture of orthogonal-polynomial basis responses).
 - Bodnar, C., Di Giovanni, F., Chamberlain, B. P., Liò, P., & Bronstein, M. M. (2022). [Neural Sheaf Diffusion: A Topological Perspective on Heterophily and Oversmoothing in GNNs](https://arxiv.org/abs/2202.04579). *NeurIPS 2022* (the base architecture that PolyNSD extends with a learnable polynomial diffusion filter).
 - Defferrard, M., Bresson, X., & Vandergheynst, P. (2016). [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://arxiv.org/abs/1606.09375). *NeurIPS 2016* (ChebNet: the Chebyshev recurrence and spectral rescaling, on the ordinary graph Laplacian).
 - Chien, E., Peng, J., Li, P., & Milenkovic, O. (2021). [Adaptive Universal Generalized PageRank Graph Neural Network](https://arxiv.org/abs/2006.07988). *ICLR 2021* (GPRGNN: learnable polynomial coefficients as the answer to heterophily on the ordinary graph Laplacian).

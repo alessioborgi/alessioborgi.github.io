@@ -370,6 +370,14 @@ redirect_from:
       <div class="cv-award__icon">🏅</div>
       <div>
         <div class="cv-award__title"><a href="https://www.gresearch.com/news/g-research-november-2025-grant-winners/">G-Research Early Career Award</a></div>
+        <div class="cv-award__meta">Scholarship for promising young researchers · November 2026</div>
+      </div>
+    </div>
+
+    <div class="cv-award">
+      <div class="cv-award__icon">🏅</div>
+      <div>
+        <div class="cv-award__title"><a href="https://www.gresearch.com/news/g-research-november-2025-grant-winners/">G-Research Early Career Award</a></div>
         <div class="cv-award__meta">Scholarship for promising young researchers · November 2025</div>
       </div>
     </div>

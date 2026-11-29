@@ -3,20 +3,20 @@ title: "Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cell
 collection: publications
 slug: polynomial-sheaf-diffusion
 category: manuscripts
-excerpt: "**Accepted in Transactions on Machine Learning Research (TMLR).** PolyNSD learns polynomial spectral filters on the sheaf Laplacian, enabling efficient and stable propagation on graphs."
+excerpt: "**Published in Transactions on Machine Learning Research (TMLR).** PolyNSD learns polynomial spectral filters on the sheaf Laplacian, enabling efficient and stable propagation on graphs."
 date: 2025-12-02
-accepted_year: 2026
+publication_year: 2026
 venue: "Transactions on Machine Learning Research (TMLR)"
 paperurl: "https://arxiv.org/abs/2512.00242"
 bibtexurl: "https://arxiv.org/bib/2512.00242"
 codeurl: "https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion"
 posterurl: "/files/LoG_2026/PolyNSD_Poster_LoG.pdf"
-citation: 'Borgi, A.; Silvestri, F.; Liò, P. (2026). "Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves." <i>Transactions on Machine Learning Research (TMLR)</i>, accepted. arXiv:2512.00242.'
+citation: 'Borgi, A.; Silvestri, F.; Liò, P. (2026). "Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves." <i>Transactions on Machine Learning Research (TMLR)</i>. arXiv:2512.00242.'
 webpageurl: "/publications/2025-12-02-polynomial-sheaf-diffusion/"
 blogurl: "/blog/sheaf/polynsd-paper/"
 ---
 
-**Accepted in Transactions on Machine Learning Research (TMLR), 2026.**
+**Published in Transactions on Machine Learning Research (TMLR), 2026.**
 
 ## Abstract (snapshot)
 **Polynomial Neural Sheaf Diffusion (PolyNSD)** replaces repeated diffusion with learnable polynomial spectral filters on the normalised sheaf Laplacian. Evaluated through a stable Chebyshev recurrence, these filters provide multi-hop propagation while retaining the geometry of cellular sheaves. Lightweight diagonal restriction maps reduce computational and memory costs on homophilic and heterophilic graph benchmarks.

@@ -858,6 +858,38 @@ nlp:
 
 
 # ──────────────────────────────────────────────────────────────────────────
+# BOOK XII: ICON — IN-CONTEXT OPERATOR NETWORKS
+# ──────────────────────────────────────────────────────────────────────────
+icon:
+  label: "Book XII: ICON — In-Context Operator Networks"
+  icon: "🧮"
+  color: "#0891b2"
+  overview:
+    - { slug: "2026-11-29-icon-overview", title: "In-Context Operator Networks: A Guide to the ICON Family", published: online }
+  sections:
+    foundations:
+      label: "Foundations & Core Papers"
+      posts:
+        - { slug: "2026-11-29-icon-paper", title: "ICON: Learning an Operator from Demonstrations", published: online }
+        - { slug: "2026-11-29-icon-lm", title: "ICON-LM: Captions, Numerical Tokens, and Next-Function Prediction", published: online }
+        - { slug: "2026-11-29-icon-pde-generalization", title: "PDE Generalization: What Changes When the Flux Changes?", published: online }
+    spatial:
+      label: "Dense Fields & Irregular Graphs"
+      posts:
+        - { slug: "2026-11-29-vicon", title: "VICON: Patch-Based In-Context Learning for Fluid Dynamics", published: online }
+        - { slug: "2026-11-29-gicon", title: "GICON: Spatial Message Passing Meets Contextual Attention", published: online }
+    inference:
+      label: "Inference-Time Adaptation & Cross-Disciplinary Models"
+      posts:
+        - { slug: "2026-11-29-chain-of-operators", title: "Chain of Operators: Adapting Frozen ICONs with Numerical Programs", published: online }
+        - { slug: "2026-11-29-unicon", title: "UNICON: A Shared Interface for Numerical Systems", published: online }
+    applications:
+      label: "Control & Robotics"
+      posts:
+        - { slug: "2026-11-29-icon-linear-propagators", title: "ICON for Linear Propagators: From Operator Inference to Control", published: online }
+        - { slug: "2026-11-29-vicx", title: "VICX: Turning Generated Video into Robot Trajectories", published: online }
+
+# ──────────────────────────────────────────────────────────────────────────
 # A1: MATHEMATICAL BASICS
 # ──────────────────────────────────────────────────────────────────────────
 math-basics:

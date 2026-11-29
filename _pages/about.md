@@ -617,7 +617,7 @@ I'm a PhD student in <strong>Graph Neural Networks and Generative AI</strong>, u
 
 <p>In October–November 2026, I visited <strong>Shanghai Normal University</strong> in Shanghai under the supervision of <strong>Prof. Ling Guo</strong> and <strong>Zhejiang Normal University</strong> in Jinhua under the supervision of <strong>Prof. Ming Li</strong>.</p>
 
-<p><strong>Research update:</strong> <a href="/publications/2025-12-02-polynomial-sheaf-diffusion/">PolyNSD</a> has been accepted in <strong>Transactions on Machine Learning Research (TMLR)</strong>. The <a href="https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion">code</a> and <a href="/files/LoG_2026/PolyNSD_Poster_LoG.pdf">poster</a> are available.</p>
+<p><strong>Research update:</strong> <a href="/publications/2025-12-02-polynomial-sheaf-diffusion/">PolyNSD</a> has been published in <strong>Transactions on Machine Learning Research (TMLR)</strong>. The <a href="https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion">code</a> and <a href="/files/LoG_2026/PolyNSD_Poster_LoG.pdf">poster</a> are available.</p>
 
 <!-- ============================================================
      COLLAB CARD (inside About Me)

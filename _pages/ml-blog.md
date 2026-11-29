@@ -1538,6 +1538,54 @@ author_profile: true
   </div>
 </div>
 
+<!-- Book XII: In-Context Operator Networks -->
+<div class="blog-book" data-book="icon" id="icon">
+  <div class="book-banner">
+    <span class="book-icon" aria-hidden="true">🧮</span>
+    <div>
+      <h2>Book XII, ICON: In-Context Operator Networks</h2>
+      <p>Learning operators from examples: ICON, ICON-LM, VICON, GICON, CHOP, UNICON, and applications</p>
+    </div>
+  </div>
+  <div class="book-body">
+    {% assign icon_posts = site.posts | where: "book", "icon" %}
+    {% assign icon_overview = icon_posts | where: "is_overview", true | first %}
+    {% if icon_overview %}
+    <a class="blog-overview-card" href="{{ icon_overview.url | relative_url }}">
+      <span class="overview-label">Start Here · Overview</span>
+      <h3>{{ icon_overview.title }}</h3>
+      <p>{{ icon_overview.excerpt | strip_html }}</p>
+      <div class="blog-meta">
+        <span class="blog-read-badge">📖 {{ icon_overview.read_mins }} min read</span>
+        <span>Foundations, nine paper explainers, and a guide to evaluating generalization</span>
+      </div>
+    </a>
+    {% endif %}
+    {% for section in site.data.mlblogposts.icon.sections %}
+      <div class="subsection-label" data-section="{{ section[0] }}">{{ section[1].label }}</div>
+      <div class="chapters-grid">
+        {% for entry in section[1].posts %}
+          {% if entry.published == "online" %}
+            {% assign post_path = "_posts/" | append: entry.slug | append: ".md" %}
+            {% assign post = icon_posts | where: "path", post_path | first %}
+            {% if post %}
+            <a class="chapter-card" href="{{ post.url | relative_url }}">
+              <span class="ch-icon">{{ post.icon | default: "📄" }}</span>
+              <h4>{{ post.title }}</h4>
+              <p>{{ post.excerpt | strip_html | truncate: 105 }}</p>
+              <div class="ch-meta">
+                <span class="ch-time">⏱ {{ post.read_mins }} min</span>
+                {% for tag in post.tags limit:2 %}<span class="ch-tag">{{ tag }}</span>{% endfor %}
+              </div>
+            </a>
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
 <!-- ════════════════════════════════════════════════════════ -->
 <!--  APPENDIX BOOKS A1–A7 · FOUNDATIONS &amp; REVISION         -->
 <!-- ════════════════════════════════════════════════════════ -->
