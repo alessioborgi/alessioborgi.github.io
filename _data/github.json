@@ -2,18 +2,18 @@
   "username": "alessioborgi",
   "total_stars": 112,
   "total_forks": 20,
-  "public_repos": 34,
+  "public_repos": 35,
   "followers": 23,
   "top_languages": [
     {
       "name": "Jupyter Notebook",
-      "bytes": 618556012,
-      "percent": 94.6
+      "bytes": 618556267,
+      "percent": 94.5
     },
     {
       "name": "Python",
-      "bytes": 32062268,
-      "percent": 4.9
+      "bytes": 32656642,
+      "percent": 5.0
     },
     {
       "name": "Go",
