@@ -1910,6 +1910,7 @@ author_profile: true
 document.addEventListener('DOMContentLoaded', function () {
   var mlBlogCatalog = {{ site.data.mlblogposts | jsonify }};
   var authoredPaperSlugs = [
+    '2026-11-29-sheaf-mpnn-paper',
     '2026-10-21-bochner-sheaf-laplacians',
     '2026-10-21-localejepa',
     '2026-05-11-gape-paper',

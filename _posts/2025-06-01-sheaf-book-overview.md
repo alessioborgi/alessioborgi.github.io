@@ -331,6 +331,7 @@ The paper chapters are published; the foundations and theory chapters are still 
   <li><strong><a href="/blog/sheaf/hetsheaf-paper/" style="color:#99f6e4">HetSheaf</a></strong>, sheaves on heterogeneous graphs, where node and edge <em>types</em> condition the restriction maps.</li>
   <li><strong><a href="/blog/sheaf/sheafpool/" style="color:#99f6e4">SheafPool</a></strong>, graph-level readout that respects the sheaf's basis ambiguity.</li>
   <li><strong><a href="/blog/sheaf/bochner-sheaf-laplacians/" style="color:#99f6e4">Bochner–Weitzenböck for sheaves</a></strong>, separates transport from local response, then connects holonomy and curvature to diagnostics of what trained networks learn.</li>
+  <li><strong><a href="/blog/sheaf/sheaf-mpnn-paper/" style="color:#99f6e4">Sheaf-MPNN</a></strong>, implements sheaf operators through local transport and aggregation, connecting the different model families in one computational framework.</li>
   <li><strong><a href="/blog/sheaf/braindyn-paper/" style="color:#99f6e4">BrainDyn</a></strong>, sheaves inside a neural ODE, applied to brain dynamics. The most different thing in the book.</li>
 </ol>
 </div>
