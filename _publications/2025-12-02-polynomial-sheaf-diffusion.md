@@ -3,6 +3,7 @@ title: "Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cell
 collection: publications
 slug: polynomial-sheaf-diffusion
 category: manuscripts
+publication_order: 1
 excerpt: "**Published in Transactions on Machine Learning Research (TMLR).** PolyNSD learns polynomial spectral filters on the sheaf Laplacian, enabling efficient and stable propagation on graphs."
 date: 2025-12-02
 publication_year: 2026

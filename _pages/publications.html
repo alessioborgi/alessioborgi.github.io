@@ -180,8 +180,11 @@ author_profile: true
         {{ category[1].title }}
       </div>
       <div class="pub-section-body">
-        {% for post in site.publications reversed %}
-          {% if post.category != category[0] %}{% continue %}{% endif %}
+        {% assign category_posts = site.publications | where: "category", category[0] | reverse %}
+        {% if category[0] == "manuscripts" %}
+          {% assign category_posts = category_posts | sort: "publication_order" %}
+        {% endif %}
+        {% for post in category_posts %}
           {% include archive-single.html type="pub-card" %}
         {% endfor %}
       </div>

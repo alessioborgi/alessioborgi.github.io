@@ -615,10 +615,6 @@ redirect_from:
 I'm a PhD student in <strong>Graph Neural Networks and Generative AI</strong>, under the supervision of <a href="https://www.cst.cam.ac.uk/people/pl219">Prof. Pietro Liò</a> (🇬🇧 University of Cambridge) and co-supervised by <a href="https://fabsilvestri.github.io/">Prof. Fabrizio Silvestri</a> (🇮🇹 Sapienza University of Rome). I obtained my Master of Engineering in <em>Artificial Intelligence &amp; Robotics</em> and my Bachelor of Engineering in <em>Applied Computer Science and Artificial Intelligence</em> at Sapienza, both with the highest marks. My research sits at the intersection of <em>Graph Neural Networks</em>, <em>Geometric Deep Learning</em>, <em>Topological Deep Learning</em> and <em>Diffusion Models</em>, with applications to <em>Robotics</em>, <em>Vision</em>, and <em>Biomedical AI</em>.
 </div>
 
-<p>In October–November 2026, I visited <strong>Shanghai Normal University</strong> in Shanghai under the supervision of <strong>Prof. Ling Guo</strong> and <strong>Zhejiang Normal University</strong> in Jinhua under the supervision of <strong>Prof. Ming Li</strong>.</p>
-
-<p><strong>Research update:</strong> <a href="/publications/2025-12-02-polynomial-sheaf-diffusion/">PolyNSD</a> has been published in <strong>Transactions on Machine Learning Research (TMLR)</strong>. The <a href="https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion">code</a> and <a href="/files/LoG_2026/PolyNSD_Poster_LoG.pdf">poster</a> are available.</p>
-
 <!-- ============================================================
      COLLAB CARD (inside About Me)
      ============================================================ -->
