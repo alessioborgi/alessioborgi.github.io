@@ -24,6 +24,8 @@ toc_label: Contents
 
 **Paper:** Liu Yang, Siting Liu, Tingwei Meng, and Stanley J. Osher. PNAS 120(39), 2023. [Published paper](https://doi.org/10.1073/pnas.2310142120) · [Open-access published PDF](https://escholarship.org/content/qt9b80d5p1/qt9b80d5p1.pdf) · [Author code](https://github.com/LiuYangMage/in-context-operator-networks).
 
+{% include paper-preview.html paper="arxiv-2304-07993v3" %}
+
 ## What the paper introduces
 
 ICON conditions on several condition–quantity-of-interest pairs from one operator and a new condition. Functions are represented by sampled coordinates and values. An encoder processes the numerical prompt, while a decoder uses requested output coordinates to produce the query's output values. Parameters are learned across many operators, then held fixed for inference. The reported study spans 19 problem types, including forward and inverse differential-equation and mean-field-control tasks. These are empirical demonstrations on specified families, rather than a guarantee for arbitrary equations. See the [published formulation and experiments](https://doi.org/10.1073/pnas.2310142120).

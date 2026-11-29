@@ -24,6 +24,8 @@ toc_label: Contents
 
 **Paper:** Liu Yang and Stanley J. Osher. *Journal of Computational Physics* 519, 113379, 2024. [Journal paper](https://doi.org/10.1016/j.jcp.2024.113379) · [Preprint](https://arxiv.org/abs/2401.07364) · [Code](https://github.com/LiuYangMage/in-context-operator-networks).
 
+{% include paper-preview.html paper="arxiv-2401-07364v2" %}
+
 ## The experiment being asked
 
 The study considers periodic one-dimensional scalar conservation laws,

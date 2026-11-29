@@ -24,6 +24,8 @@ toc_label: Contents
 
 **Paper:** Minghui Yang, Chenghan Wu, Ling Guo, and Liu Yang, *Chain of Operators: An Inference-Time Harness for In-Context Operator Learning*. [Preprint v3, November 20, 2026](https://arxiv.org/abs/2606.12318v3) · [Full text](https://arxiv.org/html/2606.12318v3).
 
+{% include paper-preview.html paper="arxiv-2606-12318v3" %}
+
 ## What the paper actually composes
 
 CHOP wraps frozen ICON calls in explicit numerical programs. Its components include invertible prompt transformations, corrections estimated from held-out demonstrations, candidate combinations, and physical operations. Task-specific programs are selected on separate data and fixed before evaluation. The revision studies conservation laws, mean-field control, and air-quality prediction; benefits vary, and some complete-program transfers do not improve performance even when a component transfers successfully. [Methods and transfer analysis](https://arxiv.org/html/2606.12318v3).

@@ -23,6 +23,8 @@ is_overview: true
 
 <div class="tldr-box"><strong>The central idea:</strong> show a model several input–output functions from one system, then ask it to predict the output for a new input. The examples specify the task; the network weights stay fixed during that prediction.</div>
 
+{% include paper-preview.html paper="arxiv-2304-07993v3" %}
+
 ## From functions to operators
 
 A function maps an input to a value: $$u(x)$$ might give temperature at position $$x$$. An **operator** maps an entire function to another function. A heat-evolution operator takes an initial temperature profile and returns the profile after a specified duration:

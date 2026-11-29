@@ -24,6 +24,8 @@ toc_label: Contents
 
 **Paper:** Tingwei Meng, Moritz Voß, Nils Detering, Giulio Farolfi, Stanley Osher, and Georg Menz, *In-Context Operator Learning for Linear Propagator Models*. [Preprint](https://arxiv.org/abs/2501.15106) · [Full text, v1](https://arxiv.org/html/2501.15106v1).
 
+{% include paper-preview.html paper="arxiv-2501-15106v1" %}
+
 ## The paper's application
 
 The work studies transient price-impact models. ICON learns the mapping from a trading-rate function to its induced impact; demonstrations identify a particular response regime at inference. The resulting surrogate is then used to optimize a neural control policy, called OCnet. Experiments compare with known optimal solutions and test kernels outside the training set. This is a controlled study of surrogate-based optimization, not evidence of profitable live trading. [Formulation and experiments](https://arxiv.org/html/2501.15106v1).

@@ -32,6 +32,8 @@ toc_label: Contents
 <a href="https://arxiv.org/abs/2611.04670v2">📄 Paper</a> · <a href="https://arxiv.org/pdf/2611.04670v2">PDF</a> · <a href="https://github.com/alessioborgi/sheaf-mpnn">💻 Code</a> · <a href="https://alessioborgi.github.io/sheaf-mpnn/">📚 Documentation</a>
 </div>
 
+{% include paper-preview.html paper="arxiv-2611-04670v2" %}
+
 ## What the paper contributes
 
 Sheaf-MPNN provides a shared message-passing formulation and library for 15 sheaf-network families, with homogeneous and heterogeneous variants, directed settings, multiple restriction-map parameterizations, and benchmark tooling. Its equivalence results require matching the original normalization, state, and update rule. A common interface therefore preserves architecture-specific dynamics rather than making every model the same diffusion layer. [Paper, Sections 2–3 and Appendix B](https://arxiv.org/html/2611.04670v2).

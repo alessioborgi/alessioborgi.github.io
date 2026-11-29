@@ -628,3 +628,85 @@ arxiv-2410-03755:
   image: /images/blog/papers/arxiv-2410-03755.png
   width: 1100
   height: 1424
+
+# ICON book and Sheaf-MPNN: versioned source PDFs.
+arxiv-2304-07993v3:
+  title: In-Context Operator Learning with Data Prompts for Differential Equation Problems
+  authors: Liu Yang, Siting Liu, Tingwei Meng, Stanley J. Osher
+  source: https://arxiv.org/abs/2304.07993v3
+  pdf: https://arxiv.org/pdf/2304.07993v3
+  image: /images/blog/papers/arxiv-2304-07993v3.png
+  width: 1100
+  height: 1424
+arxiv-2308-05061v4:
+  title: Fine-Tune Language Models as Multi-Modal Differential Equation Solvers
+  authors: Liu Yang, Siting Liu, Stanley J. Osher
+  source: https://arxiv.org/abs/2308.05061v4
+  pdf: https://arxiv.org/pdf/2308.05061v4
+  image: /images/blog/papers/arxiv-2308-05061v4.png
+  width: 1100
+  height: 1424
+arxiv-2401-07364v2:
+  title: 'PDE Generalization of In-Context Operator Networks: A Study on 1D Scalar Nonlinear Conservation Laws'
+  authors: Liu Yang, Stanley J. Osher
+  source: https://arxiv.org/abs/2401.07364v2
+  pdf: https://arxiv.org/pdf/2401.07364v2
+  image: /images/blog/papers/arxiv-2401-07364v2.png
+  width: 1100
+  height: 1424
+arxiv-2411-16063v5:
+  title: 'VICON: Vision In-Context Operator Networks for Multi-Physics Fluid Dynamics Prediction'
+  authors: Yadi Cao, Yuxuan Liu, Liu Yang, Rose Yu, Hayden Schaeffer, Stanley Osher
+  source: https://arxiv.org/abs/2411.16063v5
+  pdf: https://arxiv.org/pdf/2411.16063v5
+  image: /images/blog/papers/arxiv-2411-16063v5.png
+  width: 1100
+  height: 1424
+arxiv-2603-12725v3:
+  title: Graph In-Context Operator Networks for Generalizable Spatiotemporal Prediction
+  authors: Chenghan Wu, Zongmin Yu, Boai Sun, Liu Yang
+  source: https://arxiv.org/abs/2603.12725v3
+  pdf: https://arxiv.org/pdf/2603.12725v3
+  image: /images/blog/papers/arxiv-2603-12725v3.png
+  width: 1100
+  height: 1424
+arxiv-2606-12318v3:
+  title: 'Chain of Operators: An Inference-Time Harness for In-Context Operator Learning'
+  authors: Minghui Yang, Chenghan Wu, Ling Guo, Liu Yang
+  source: https://arxiv.org/abs/2606.12318v3
+  pdf: https://arxiv.org/pdf/2606.12318v3
+  image: /images/blog/papers/arxiv-2606-12318v3.png
+  width: 1100
+  height: 1556
+arxiv-2607-28432v3:
+  title: A Foundation Model of Numerical Intelligence with Cross-Disciplinary Generalization
+  authors: Chenghan Wu, Zongmin Yu, Liu Yang
+  source: https://arxiv.org/abs/2607.28432v3
+  pdf: https://arxiv.org/pdf/2607.28432v3
+  image: /images/blog/papers/arxiv-2607-28432v3.png
+  width: 1100
+  height: 1556
+arxiv-2501-15106v1:
+  title: In-Context Operator Learning for Linear Propagator Models
+  authors: Tingwei Meng, Moritz Voß, Nils Detering, Giulio Farolfi, Stanley Osher, Georg Menz
+  source: https://arxiv.org/abs/2501.15106v1
+  pdf: https://arxiv.org/pdf/2501.15106v1
+  image: /images/blog/papers/arxiv-2501-15106v1.png
+  width: 1100
+  height: 1424
+arxiv-2606-12028v1:
+  title: 'VICX: Generalizable Robot Manipulation via Video Generation and In-Context Operator Network'
+  authors: Song Chen, Linyan Xiang, Ying Zhou, Liu Yang
+  source: https://arxiv.org/abs/2606.12028v1
+  pdf: https://arxiv.org/pdf/2606.12028v1
+  image: /images/blog/papers/arxiv-2606-12028v1.png
+  width: 1100
+  height: 1424
+arxiv-2611-04670v2:
+  title: 'Sheaf-MPNN: A Library for Sheaf Neural Networks as Message Passing'
+  authors: Alessio Borgi et al.
+  source: https://arxiv.org/abs/2611.04670v2
+  pdf: https://arxiv.org/pdf/2611.04670v2
+  image: /images/blog/papers/arxiv-2611-04670v2.png
+  width: 1100
+  height: 1424
