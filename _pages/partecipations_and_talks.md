@@ -362,7 +362,7 @@ author_profile: true
         <div class="pt-dot pt-dot--purple"><span></span></div>
         <div class="pt-content">
           <div class="pt-period pt-period--purple">June 2026</div>
-          <div class="pt-title"><a href="https://log-meetup.github.io/" target="_blank" rel="noopener">LoG Italian Meetup 2026, Learning on Graphs</a></div>
+          <div class="pt-title"><a href="https://log26pisa.github.io/" target="_blank" rel="noopener">LoG Italian Meetup 2026, Learning on Graphs</a></div>
           <div class="pt-org">🇮🇹 Pisa, Italy &nbsp;·&nbsp; University of Pisa</div>
           <div class="pt-body">
             <p>Participated in the LoG Italian Meetup 2026, held on <strong>June 9-11, 2026</strong> at the University of Pisa, presenting work on Polynomial Neural Sheaf Diffusion.</p>

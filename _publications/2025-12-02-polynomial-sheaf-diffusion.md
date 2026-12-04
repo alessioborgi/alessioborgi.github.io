@@ -9,7 +9,7 @@ date: 2025-12-02
 publication_year: 2026
 venue: "Transactions on Machine Learning Research (TMLR)"
 paperurl: "https://arxiv.org/abs/2512.00242"
-bibtexurl: "https://arxiv.org/bib/2512.00242"
+bibtexurl: "https://arxiv.org/bibtex/2512.00242"
 codeurl: "https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion"
 posterurl: "/files/LoG_2026/PolyNSD_Poster_LoG.pdf"
 citation: 'Borgi, A.; Silvestri, F.; Liò, P. (2026). "Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves." <i>Transactions on Machine Learning Research (TMLR)</i>. arXiv:2512.00242.'
@@ -24,6 +24,6 @@ blogurl: "/blog/sheaf/polynsd-paper/"
 
 ## Resources
 - 📄 **ArXiv:** [https://arxiv.org/abs/2512.00242](https://arxiv.org/abs/2512.00242)  
-- 🧾 **BibTeX:** [https://arxiv.org/bib/2512.00242](https://arxiv.org/bib/2512.00242)
+- 🧾 **BibTeX:** [https://arxiv.org/bibtex/2512.00242](https://arxiv.org/bibtex/2512.00242)
 - 💻 **Code:** [GitHub repository](https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion)
 - 🪧 **Poster:** [View the PolyNSD poster (PDF)](/files/LoG_2026/PolyNSD_Poster_LoG.pdf)

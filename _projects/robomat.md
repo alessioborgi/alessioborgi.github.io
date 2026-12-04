@@ -60,4 +60,4 @@ Contributions are welcome! If you’d like to add new features, improve existing
 4. Create a pull request to merge your changes into the main repository.
 
 ## License
-This project is licensed under the CC0-1.0 License. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the CC0-1.0 License. See the [LICENSE](https://github.com/alessioborgi/RoboMAT/blob/main/LICENSE) file for more details.
