@@ -33,7 +33,7 @@ GNNs are powerful for structured data but can be opaque, especially in sensitive
 ## Architecture
 
 <div style="text-align: center">
-  <img src="{{ '/images/xgnn/general_architecture.png' | relative_url }}" alt="General architecture" width="1200">
+  <img src="{{ '/images/XGNN/general_architecture.png' | relative_url }}" alt="General architecture" width="1200">
 </div>
 
 ### Graph Neural Network (GNN)
@@ -45,7 +45,7 @@ Backbone: **Graph Convolutional Network (GCN)** for graph classification.
 
 ### Graph Generator for Explanations
 <div style="text-align: center">
-  <img src="{{ '/images/xgnn/generator_architecture.png' | relative_url }}" alt="Generator architecture" width="1200">
+  <img src="{{ '/images/XGNN/generator_architecture.png' | relative_url }}" alt="Generator architecture" width="1200">
 </div>
 
 RL-based graph generator builds graphs that maximize GNN confidence for a target class:
@@ -83,7 +83,7 @@ Framework adaptable to other datasets (social, proteins, etc.).
 
 ### Results Overview
 <div style="text-align: center">
-  <img src="{{ '/images/xgnn/MUTAG_results.png' | relative_url }}" alt="MUTAG results" width="1200">
+  <img src="{{ '/images/XGNN/MUTAG_results.png' | relative_url }}" alt="MUTAG results" width="1200">
 </div>
 
 Top row: class \(C=0\) graphs with high \(p_{c0}\). Bottom row: class \(C=1\) graphs with high \(p_{c1}\). Structural patterns respect chemical rules and class-specific features.

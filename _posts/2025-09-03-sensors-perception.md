@@ -89,7 +89,7 @@ Suppose two estimates both reuse the same camera detection. Treating them as ind
 
 Timing matters too. At 0.5 metres per second, a 0.1-second delay corresponds to 0.05 metres of motion. Combining the old position with a current joint reading without alignment describes a scene that may never have existed.
 
-Calibration supplies the mapping between sensor units and geometry. A correct estimator using a wrong camera-to-base transform can confidently report the wrong location. The [robot_localization sensor-data guide](https://github.com/cra-ros-pkg/robot_localization/blob/ros2/doc/preparing_sensor_data.rst) gives concrete examples of frame, sign, and covariance conventions.
+Calibration supplies the mapping between sensor units and geometry. A correct estimator using a wrong camera-to-base transform can confidently report the wrong location. The [robot_localization sensor-data guide](https://github.com/cra-ros-pkg/robot_localization/blob/rolling-devel/doc/preparing_sensor_data.rst) gives concrete examples of frame, sign, and covariance conventions.
 
 <div class="insight-box"><strong>Key Insight:</strong> Sensor fusion improves an estimate when its models and uncertainty assumptions describe the evidence. More measurements do not automatically mean more independent or better information.</div>
 
@@ -98,4 +98,4 @@ Next, [feedback control](/blog/robotics/robot-control/) uses the estimate to cor
 ## References
 
 1. Welch, G., & Bishop, G. [An Introduction to the Kalman Filter: SIGGRAPH course notes](https://www.cs.cornell.edu/courses/cs4758/2012sp/materials/kalman_notes.pdf).
-2. robot_localization maintainers. [Preparing sensor data](https://github.com/cra-ros-pkg/robot_localization/blob/ros2/doc/preparing_sensor_data.rst).
+2. robot_localization maintainers. [Preparing sensor data](https://github.com/cra-ros-pkg/robot_localization/blob/rolling-devel/doc/preparing_sensor_data.rst).

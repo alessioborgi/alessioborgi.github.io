@@ -399,6 +399,7 @@ author_profile: true
 {% comment %} Cross-listed from Book III: Top-A is an attention paper as much as a sheaf one. {% endcomment %}
 {% assign topa_cross  = site.posts | where: "slug", "topological-attention" | first %}
 {% if topa_cross %}{% assign t_core = t_core | push: topa_cross %}{% endif %}
+{% assign gen_esnn_cross = site.posts | where: "slug", "gen-esnn" | first %}
 {% assign t_pe        = transformer_posts | where: "subsection", "positional-encodings" %}
 {% assign t_variants  = transformer_posts | where: "subsection", "variants" %}
 {% assign t_vision    = transformer_posts | where: "subsection", "vision" %}
@@ -1323,6 +1324,7 @@ author_profile: true
     {% for grp in df_groups %}
       {% assign parts = grp | split: "|" %}
       {% assign items = diffusion_posts | where: "subsection", parts[0] %}
+      {% if parts[0] == "applications" and gen_esnn_cross %}{% assign items = items | push: gen_esnn_cross %}{% endif %}
       {% if items.size > 0 %}
       <div class="subsection-label" data-section="{{ parts[0] }}">{{ parts[2] }} {{ parts[1] }}</div>
       <div class="chapters-grid">
@@ -1910,6 +1912,7 @@ author_profile: true
 document.addEventListener('DOMContentLoaded', function () {
   var mlBlogCatalog = {{ site.data.mlblogposts | jsonify }};
   var authoredPaperSlugs = [
+    '2026-12-09-gen-esnn',
     '2026-11-29-sheaf-mpnn-paper',
     '2026-10-21-bochner-sheaf-laplacians',
     '2026-10-21-localejepa',

@@ -213,6 +213,7 @@ exclude:
   - tmp
   - vendor
   - Z-SASLM.github.io-main/static/index_original.html
+  - profile-repo
 keep_files:
   - .git
   - .svn
