@@ -1,7 +1,7 @@
 {
   "username": "alessioborgi",
-  "total_stars": 115,
-  "total_forks": 20,
+  "total_stars": 117,
+  "total_forks": 21,
   "public_repos": 35,
   "followers": 23,
   "top_languages": [
@@ -51,8 +51,8 @@
       "name": "sheaf-mpnn",
       "html_url": "https://github.com/alessioborgi/sheaf-mpnn",
       "description": "A clean PyTorch / PyG implementation library of Sheaf Neural Networks as Message Passing comprising all variants and a benchmark suite with 14+ Datasets.",
-      "stars": 33,
-      "forks": 4,
+      "stars": 34,
+      "forks": 5,
       "language": "Jupyter Notebook"
     },
     {
@@ -75,7 +75,7 @@
       "name": "RealTime-VLM",
       "html_url": "https://github.com/alessioborgi/RealTime-VLM",
       "description": "RealTime-VLM brings real-time VLM inference to the browser. It continuously captures webcam frames, sends image+text to an OpenAI-compatible API, and displays responses with sub-second latency. Works with local or hosted VLMs.",
-      "stars": 11,
+      "stars": 12,
       "forks": 0,
       "language": "JavaScript"
     },
