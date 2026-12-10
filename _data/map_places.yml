@@ -10,11 +10,11 @@
 
 ################################ STUDY ################################
 - name: "Sydney"
-  subtitle: "NeurIPS 2027 · NeurReps Workshop"
+  subtitle: "NeurIPS 2026 · NeurReps Workshop"
   type: "study"
   lat: -33.8688
   lng: 151.2093
-  date: "2027"
+  date: "2026"
   note: "Sydney, Australia 🇦🇺. Presented HetSheaf (Heterogeneous Sheaf Neural Networks) at the NeurReps Workshop on Symmetry and Geometry in Neural Representations."
 
 - name: "Shanghai"
