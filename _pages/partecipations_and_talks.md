@@ -234,8 +234,8 @@ author_profile: true
             <p>Presented <strong>HetSheaf: Heterogeneous Sheaf Neural Networks</strong> at the <strong>NeurReps Workshop on Symmetry and Geometry in Neural Representations</strong>, held in conjunction with NeurIPS 2026.</p>
           </div>
           <div class="pt-badges">
-            <a class="pt-link-btn" href="/files/HetSheaf/HetSheaf_Poster.pdf" target="_blank" rel="noopener">🪧 View Poster</a>
-            <a class="pt-link-btn" href="/blog/sheaf/hetsheaf-paper/">📘 Read the ML Blog Companion</a>
+            <a class="pt-link-btn" href="/files/HetSheaf/HetSheaf_Poster.pdf" target="_blank" rel="noopener">🪧 View HetSheaf Poster</a>
+            <a class="pt-link-btn" href="/blog/sheaf/hetsheaf-paper/">📘 Read HetSheaf Blog</a>
             <span class="pt-badge--purple pt-badge">NeurIPS 2026</span>
             <span class="pt-badge--blue pt-badge">NeurReps Workshop</span>
             <span class="pt-badge">Paper Presentation</span>
