@@ -1,7 +1,7 @@
 {
   "username": "alessioborgi",
   "total_stars": 125,
-  "total_forks": 21,
+  "total_forks": 22,
   "public_repos": 35,
   "followers": 24,
   "top_languages": [
@@ -60,7 +60,7 @@
       "html_url": "https://github.com/alessioborgi/LocaLeJEPA",
       "description": "[ICLR 2027] LocaLeJEPA: JEPA self-supervised learning that matches the embedding distribution locally, in k-means neighborhoods, instead of globally, giving stronger features across Euclidean, hyperbolic and equivariant encoders.",
       "stars": 20,
-      "forks": 0,
+      "forks": 1,
       "language": "Python"
     },
     {
