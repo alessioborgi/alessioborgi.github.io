@@ -2,14 +2,15 @@
 title: "LocaLeJEPA: Maximum Entropy Representations under Geometric Priors"
 collection: publications
 slug: localejepa
-category: preprints
-excerpt: "**LocaLeJEPA** replaces a global Gaussian constraint with centred, local uniform-ball matching for self-supervised learning. Its entropy-inspired regulariser leaves neighbourhood locations free and improves frozen-feature recognition and transfer across Euclidean, hyperbolic and equivariant encoders."
+category: conferences
+excerpt: "**Accepted at ICLR 2027.** **LocaLeJEPA** replaces a global Gaussian constraint with centred, local uniform-ball matching for self-supervised learning. Its entropy-inspired regulariser leaves neighbourhood locations free and improves frozen-feature recognition and transfer across Euclidean, hyperbolic and equivariant encoders."
 date: 2026-10-20
-venue: "arXiv preprint arXiv:2610.28458"
+publication_year: 2027
+venue: "ICLR 2027 - International Conference on Learning Representations, (San Francisco, USA 🇺🇸)"
 paperurl: "https://arxiv.org/pdf/2610.28458"
 bibtexurl: "https://arxiv.org/bibtex/2610.28458"
 codeurl: "https://github.com/alessioborgi/LocaLeJEPA"
-citation: 'Tandon, K.; Borgi, A.; Snopov, P.; García-Redondo, I.; D’Ascenzo, D.; Cultrera di Montesano, S.; Silvestri, F.; Liò, P.; Dominici, F.; Balestriero, R.; Battiloro, C. (2026). "LocaLeJEPA: Maximum Entropy Representations under Geometric Priors." <i>arXiv:2610.28458</i>.'
+citation: 'Tandon, K.; Borgi, A.; Snopov, P.; García-Redondo, I.; D’Ascenzo, D.; Cultrera di Montesano, S.; Silvestri, F.; Liò, P.; Dominici, F.; Balestriero, R.; Battiloro, C. (2027). "LocaLeJEPA: Maximum Entropy Representations under Geometric Priors." <i>International Conference on Learning Representations (ICLR)</i>. arXiv:2610.28458.'
 webpageurl: "/publications/2026-10-20-localejepa/"
 blogurl: "/blog/jepa/localejepa/"
 ---
@@ -24,6 +25,7 @@ Kartik Tandon and Alessio Borgi contributed equally.
 
 ## Resources
 
+- 🏛️ **Venue:** International Conference on Learning Representations (ICLR) 2027, San Francisco, USA
 - 📄 **ArXiv:** [arXiv:2610.28458](https://arxiv.org/abs/2610.28458)
 - 🧾 **BibTeX:** [arXiv BibTeX](https://arxiv.org/bibtex/2610.28458)
 - 💻 **Code:** [LocaLeJEPA on GitHub](https://github.com/alessioborgi/LocaLeJEPA)
