@@ -76,14 +76,15 @@ toc_label: "Contents"
 <div class="paper-meta">
   <strong>Paper:</strong> "Polynomial Neural Sheaf Diffusion" &nbsp;·&nbsp; arXiv:2512.00242<br>
   <strong>Authors:</strong> <em>A. Borgi</em>, F. Silvestri, P. Liò<br>
-  <strong>Venue:</strong> Transactions on Machine Learning Research (TMLR), published in 2026 &nbsp;·&nbsp;
+  <strong>Venue:</strong> Transactions on Machine Learning Research (TMLR), published 8 December 2026 &nbsp;·&nbsp;
+  <a href="https://openreview.net/forum?id=3pG3toq8vI" target="_blank" rel="noopener">📚 Published version (TMLR)</a> &nbsp;·&nbsp;
   <a href="https://arxiv.org/abs/2512.00242" target="_blank" rel="noopener">📄 Read the paper</a> &nbsp;·&nbsp;
   <a href="https://github.com/alessioborgi/Polynomial-Neural-Sheaf-Diffusion" target="_blank" rel="noopener">💻 Code</a> &nbsp;·&nbsp;
   <a href="/files/LoG_2026/PolyNSD_Poster_LoG.pdf" target="_blank" rel="noopener">🪧 View poster (PDF)</a>
 </div>
 
 <div class="paper-preview">
-{% include figure image_path="/images/blog/papers/polynsd-paper.png" alt="First page of the Polynomial Neural Sheaf Diffusion paper" caption="Paper preview, Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves (Borgi et al., 2025)." %}
+{% include figure image_path="/images/blog/papers/polynsd-paper.png" alt="First page of the Polynomial Neural Sheaf Diffusion paper" caption="Paper preview, Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves (Borgi et al., 2026)." %}
 </div>
 
 ## Why This Paper Exists
