@@ -2,7 +2,7 @@
 layout: single
 title: "JEPA: Learning What to Predict in Representation Space"
 date: 2026-10-15
-last_modified_at: 2026-10-21
+last_modified_at: 2026-12-28
 categories: [jepa]
 book: jepa
 subsection: foundations
@@ -67,19 +67,67 @@ A second failure is subtler. Suppose two scenes differ only in whether a cup is 
 
 ## A reading route through the book
 
+### Images and foundations
+
 | Chapter | Question to carry into the paper |
 |---|---|
+| [LeCun's 2022 proposal](/blog/jepa/path-towards-autonomous-machine-intelligence/) | Why should a machine predict representations at all? |
 | [I-JEPA](/blog/jepa/i-jepa/) | How do masking and target features shape image learning? |
 | [LeJEPA](/blog/jepa/lejepa/) | Why must agreement be paired with a distribution constraint? |
 | [LocaLeJEPA](/blog/jepa/localejepa/) | How can local entropy-inspired regularisation respect geometric priors? |
+
+### Regularisation and theory
+
+| Chapter | Question to carry into the paper |
+|---|---|
+| [VICReg](/blog/jepa/vicreg/) | Which statistics rule out collapse? |
+| [Gaussian embeddings](/blog/jepa/gaussian-embeddings/) | What does a JEPA learn about the density of its data? |
+| [Rectified LpJEPA](/blog/jepa/rectified-lpjepa/) | What changes when embeddings should be sparse? |
+| [Feature suppression](/blog/jepa/feature-suppression/) | Which features can a low loss hide? |
+
+### Video and world models
+
+| Chapter | Question to carry into the paper |
+|---|---|
 | [V-JEPA](/blog/jepa/v-jepa/) | What changes when the missing information spans time? |
 | [V-JEPA 2](/blog/jepa/v-jepa-2/) | What additional information makes action-conditioned planning possible? |
 | [V-JEPA 2.1](/blog/jepa/v-jepa-2-1/) | Why can good global features still be poor local features? |
 | [LeWorldModel](/blog/jepa/leworldmodel/) | How can visual representations and action-conditioned dynamics be learned together? |
+| [DINO-WM](/blog/jepa/dino-wm/) | Can a planner reuse a frozen image encoder? |
+| [LeVJEPA](/blog/jepa/levjepa/) | What becomes possible without a teacher network? |
+| [LeVJEPA scaling laws](/blog/jepa/levjepa-scaling-laws/) | Should extra compute buy a larger model or more video? |
+| [Counterfactual world models](/blog/jepa/counterfactual-world-models/) | What would another action have done in the same event? |
+
+### Audio and language
+
+| Chapter | Question to carry into the paper |
+|---|---|
 | [VL-JEPA](/blog/jepa/vl-jepa/) | When should a predicted meaning be decoded into words? |
 | [Audio-JEPA](/blog/jepa/audio-jepa/) | Which sound information survives masked spectrogram prediction? |
+| [A-JEPA](/blog/jepa/a-jepa/) | How should masks change for time and frequency? |
 | [LLM-JEPA](/blog/jepa/llm-jepa/) | How can a representation objective complement token generation? |
+| [Platonic Reasoning](/blog/jepa/platonic-reasoning/) | Can ten pairs connect a new modality to language? |
+
+### Generation
+
+| Chapter | Question to carry into the paper |
+|---|---|
 | [D-JEPA](/blog/jepa/d-jepa/) | How can predicted features condition a generative denoising model? |
+
+### Graphs, point clouds and time series
+
+| Chapter | Question to carry into the paper |
+|---|---|
+| [Graph-JEPA](/blog/jepa/graph-jepa/) | What is a masked patch in a graph? |
+| [Point-JEPA](/blog/jepa/point-jepa/) | How do you order points that have no order? |
+| [LeNEPA](/blog/jepa/lenepa/) | How can a time-series model predict without a teacher? |
+
+### Libraries and benchmarks
+
+| Chapter | Question to carry into the paper |
+|---|---|
+| [EB-JEPA](/blog/jepa/eb-jepa/) | What does each loss term prevent? |
+| [stable-worldmodel](/blog/jepa/stable-worldmodel/) | Does a planner survive a change of colour or goal? |
 
 ## Reading the evidence
 
@@ -89,4 +137,4 @@ Check whether a result freezes the encoder and trains a small task head, fine-tu
 
 <div class="insight-box"><strong>Key Insight:</strong> A latent prediction loss is a design choice about what information the model should retain. Its value is established by the distinctions the representation preserves and the tasks it supports.</div>
 
-For the control background, continue into [learned model predictive control](/blog/robotics/learned-model-predictive-control/). The paper-specific chapters above each include the original first page, source links, and a worked explanation.
+To compare what such models learn, see the book on [representation learning](/blog/representation-learning/overview/). For the control background, continue into [learned model predictive control](/blog/robotics/learned-model-predictive-control/). The paper-specific chapters above each include the original first page, source links, and a worked explanation.

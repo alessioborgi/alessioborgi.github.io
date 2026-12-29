@@ -114,3 +114,21 @@ body {
     left: 0;
   }
 }
+
+/* ── Keep page text clear of the sidebar ──
+   The sidebar is sized from the viewport, but the text column is sized from the
+   centred #main container, so at some widths the two used to overlap.
+   (Strings are interpolated because Sass would try to evaluate max()/min().) */
+.sidebar ~ .page,
+.sidebar ~ .archive {
+  /* sidebar still in the page flow */
+  @media (min-width: 925px) and (max-width: 1023.98px) {
+    padding-left: 10%;
+  }
+
+  /* fixed sidebar beside the wide container: sidebar width + 28px of air,
+     minus the distance from the window edge to the start of this column */
+  @media (min-width: 1280px) {
+    padding-left: #{"max(4.2372881356%, calc(min(15.2542vw, 320px) + 28px - (max(0px, (100vw - 1320px) / 2) + 20px + 0.0847 * (min(100vw, 1320px) - 40px))))"};
+  }
+}

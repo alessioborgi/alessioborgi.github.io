@@ -707,9 +707,17 @@ jepa:
     foundations:
       label: "Images & Representation Learning"
       posts:
+        - { slug: "2026-12-28-path-towards-autonomous-machine-intelligence", title: "\"A Path Towards Autonomous Machine Intelligence\": The Proposal Behind JEPA", published: online }
         - { slug: "2026-10-15-i-jepa", title: "I-JEPA: Predicting Image Representations Behind a Mask", published: online }
         - { slug: "2026-10-15-lejepa", title: "LeJEPA: Prediction Needs a Non-Collapsing Representation", published: online }
         - { slug: "2026-10-21-localejepa", title: "LocaLeJEPA: Maximum Entropy Without Flattening the Geometry", published: online }
+    theory:
+      label: "Regularisation & Theory"
+      posts:
+        - { slug: "2026-12-28-vicreg", title: "VICReg: Preventing Collapse with Variance, Invariance and Covariance", published: online }
+        - { slug: "2026-12-28-gaussian-embeddings", title: "Gaussian Embeddings: How a JEPA Can Reveal Data Density", published: online }
+        - { slug: "2026-12-28-rectified-lpjepa", title: "Rectified LpJEPA: Choosing Sparse Features by Design", published: online }
+        - { slug: "2026-12-28-feature-suppression", title: "Feature Suppression in JEPA: Recovering What Prediction Ignores", published: online }
     video:
       label: "Video & World Models"
       posts:
@@ -717,16 +725,33 @@ jepa:
         - { slug: "2026-10-15-v-jepa-2", title: "V-JEPA 2: From Watching Video to Planning Robot Actions", published: online }
         - { slug: "2026-10-15-v-jepa-2-1", title: "V-JEPA 2.1: Why Dense Features Need Local Supervision", published: online }
         - { slug: "2026-10-16-leworldmodel", title: "LeWorldModel: Learning Action-Conditioned Dynamics from Pixels", published: online }
+        - { slug: "2026-12-28-dino-wm", title: "DINO-WM: Planning Over Pretrained Patch Features", published: online }
+        - { slug: "2026-12-28-levjepa", title: "LeVJEPA: Video Pretraining With One Encoder and 5% of the Tokens", published: online }
+        - { slug: "2026-12-28-levjepa-scaling-laws", title: "Scaling Laws for LeVJEPA: Bigger Model or More Video?", published: online }
+        - { slug: "2026-12-28-counterfactual-world-models", title: "Counterfactual World Models: What Would Have Happened Instead?", published: online }
     multimodal:
       label: "Audio & Language"
       posts:
         - { slug: "2026-10-15-vl-jepa", title: "VL-JEPA: Predicting Answer Embeddings Before Decoding Words", published: online }
         - { slug: "2026-10-16-audio-jepa", title: "Audio-JEPA: Predicting Missing Sound Representations", published: online }
+        - { slug: "2026-12-28-a-jepa", title: "A-JEPA: A Masking Curriculum for Learning to Listen", published: online }
         - { slug: "2026-10-16-llm-jepa", title: "LLM-JEPA: Add Representation Prediction Without Losing Text Generation", published: online }
+        - { slug: "2026-12-28-platonic-reasoning", title: "Platonic Reasoning: Asking Questions About Data With Ten Pairs", published: online }
     generative:
       label: "Generative Extensions"
       posts:
         - { slug: "2026-10-16-d-jepa", title: "D-JEPA: Combining Feature Prediction with Generative Denoising", published: online }
+    domains:
+      label: "Graphs, Point Clouds & Time Series"
+      posts:
+        - { slug: "2026-12-28-graph-jepa", title: "Graph-JEPA: Predicting One Subgraph from Another", published: online }
+        - { slug: "2026-12-28-point-jepa", title: "Point-JEPA: Latent Prediction on 3D Point Clouds", published: online }
+        - { slug: "2026-12-28-lenepa", title: "LeNEPA: Learning Time Series by Predicting the Next Latent", published: online }
+    tools:
+      label: "Libraries & Benchmarks"
+      posts:
+        - { slug: "2026-12-28-eb-jepa", title: "EB-JEPA: A Small Library for Understanding JEPAs", published: online }
+        - { slug: "2026-12-28-stable-worldmodel", title: "stable-worldmodel: Testing World Models Beyond Their Demo", published: online }
 
 
 
@@ -891,6 +916,65 @@ icon:
       posts:
         - { slug: "2026-11-29-icon-linear-propagators", title: "ICON for Linear Propagators: From Operator Inference to Control", published: online }
         - { slug: "2026-11-29-vicx", title: "VICX: Turning Generated Video into Robot Trajectories", published: online }
+
+# ──────────────────────────────────────────────────────────────────────────
+# BOOK XIII: REPRESENTATION LEARNING
+# ──────────────────────────────────────────────────────────────────────────
+representation-learning:
+  label: "Book XIII: Representation Learning"
+  icon:  "🧬"
+  color: "#7c3aed"
+
+  overview:
+    - { slug: "2026-12-28-overview", title: "Representation Learning: Do Different Models See the Same World?", published: online }
+
+  sections:
+    measurement:
+      label: "Measuring Similarity"
+      posts:
+        - { slug: "2026-12-28-measuring-representational-similarity", title: "Comparing Neural Networks: A Map of Similarity Measures", published: online }
+        - { slug: "2026-12-28-cka", title: "CKA: Comparing Representations Through Their Similarities", published: online }
+        - { slug: "2026-12-28-model-stitching", title: "Model Stitching: Can Two Networks Swap Parts?", published: online }
+        - { slug: "2026-12-28-shape-metrics", title: "Shape Metrics: Giving Networks a Proper Distance", published: online }
+    contrastive:
+      label: "Contrastive Learning & Identifiability"
+      posts:
+        - { slug: "2026-12-28-clip", title: "CLIP: Learning to See From Captions", published: online }
+        - { slug: "2026-12-28-alignment-uniformity", title: "Alignment and Uniformity: What Contrastive Learning Wants", published: online }
+        - { slug: "2026-12-28-linear-identifiability", title: "Linear Identifiability: Why Retraining Finds the Same Features", published: online }
+        - { slug: "2026-12-28-contrastive-learning-inverts", title: "Contrastive Learning Can Recover the Hidden Causes", published: online }
+    platonic:
+      label: "The Platonic Debate"
+      posts:
+        - { slug: "2026-12-28-platonic-representation-hypothesis", title: "The Platonic Representation Hypothesis: Are Models Converging?", published: online }
+        - { slug: "2026-12-28-vision-language-alignment", title: "Seeing Through Words: What Do Vision and Language Models Share?", published: online }
+        - { slug: "2026-12-28-aristotelian-view", title: "The Aristotelian View: Only the Neighbourhoods Converge", published: online }
+        - { slug: "2026-12-28-back-into-platos-cave", title: "Back into Plato's Cave: Does Convergence Survive More Data?", published: online }
+        - { slug: "2026-12-28-structure-over-geometry", title: "Structure over Geometry: Same Links, Different Lengths", published: online }
+        - { slug: "2026-12-28-displacement-geometry", title: "Displacement Geometry: Models Share Directions, Not Positions", published: online }
+        - { slug: "2026-12-28-where-alignment-emerges", title: "Where Does Alignment Emerge, and How Much Is a Lot?", published: online }
+        - { slug: "2026-12-28-lossy-observations", title: "Lossy Observations: One Caption Is a Noisy Measurement", published: online }
+        - { slug: "2026-12-28-shared-content", title: "What Do Converging Models Share? Mostly the Nouns", published: online }
+        - { slug: "2026-12-28-lattice-representation-hypothesis", title: "From Plato to Aristotle: One Lattice for Competing Claims", published: online }
+    alignment:
+      label: "Translating Between Latent Spaces"
+      posts:
+        - { slug: "2026-12-28-relative-representations", title: "Relative Representations: Describing Points by Their Landmarks", published: online }
+        - { slug: "2026-12-28-asif", title: "ASIF: A Multimodal Model Without Training", published: online }
+        - { slug: "2026-12-28-inverse-relative-projection", title: "Inverse Relative Projection: Translating Between Latent Spaces", published: online }
+        - { slug: "2026-12-28-geowarp", title: "GeoWarP: Aligning Images and Text With No Pairs", published: online }
+        - { slug: "2026-12-28-platonic-jepa", title: "Platonic JEPAs: When Convergence Becomes a Theorem", published: online }
+        - { slug: "2026-12-28-local-orthogonal-atlases", title: "Local Orthogonal Atlases: Many Small Maps Instead of One", published: online }
+    domains:
+      label: "Beyond Vision & Language"
+      posts:
+        - { slug: "2026-12-28-human-alignment", title: "Should Machines See the World as We Do?", published: online }
+        - { slug: "2026-12-28-chess-representations", title: "All Strong Chess AIs Are Alike", published: online }
+        - { slug: "2026-12-28-universality-llms", title: "Universality in LLMs: Meaning Lives in the Slow Waves", published: online }
+        - { slug: "2026-12-28-interatomic-potentials", title: "Do Models of Matter Share a Map of Chemistry?", published: online }
+        - { slug: "2026-12-28-convergence-without-understanding", title: "Convergence Without Understanding", published: online }
+        - { slug: "2026-12-28-neural-thickets", title: "Neural Thickets: Experts Hidden Around Pretrained Weights", published: online }
+        - { slug: "2026-12-28-representational-alignment-hypothesis", title: "Shared Structure Does Not Prove a Platonic World", published: online }
 
 # ──────────────────────────────────────────────────────────────────────────
 # A1: MATHEMATICAL BASICS

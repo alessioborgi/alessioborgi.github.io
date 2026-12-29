@@ -341,6 +341,7 @@ author_profile: true
 {% assign gdl_posts         = site.posts | where: "book", "gdl"                   | sort: "date" %}
 {% assign cyber_posts       = site.posts | where: "book", "cybersecurity"         | sort: "date" %}
 {% assign jepa_posts        = site.posts | where: "book", "jepa"                  | sort: "date" %}
+{% assign rep_posts         = site.posts | where: "book", "representation-learning" | sort: "date" %}
 {% assign nlp_posts         = site.posts | where: "book", "nlp"                   | sort: "date" %}
 {% assign mathb_posts       = site.posts | where: "book", "math-basics"           | sort: "date" %}
 {% assign statsb_posts      = site.posts | where: "book", "stats-basics"          | sort: "date" %}
@@ -1456,7 +1457,7 @@ author_profile: true
     <span class="book-icon">🧩</span>
     <div>
       <h2>Book X, JEPA</h2>
-      <p>Joint-embedding predictive architectures: images, video, world models, audio, language, and generative extensions</p>
+      <p>Joint-embedding predictive architectures: theory, images, video, world models, audio, language, graphs, and open-source tools</p>
     </div>
   </div>
   <div class="book-body">
@@ -1584,6 +1585,52 @@ author_profile: true
           {% endif %}
         {% endfor %}
       </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════ -->
+<!--  BOOK XIII · REPRESENTATION LEARNING                      -->
+<!-- ════════════════════════════════════════════════════════ -->
+<div class="blog-book" data-book="representation-learning">
+  <div class="book-banner">
+    <span class="book-icon">🧬</span>
+    <div>
+      <h2>Book XIII, Representation Learning</h2>
+      <p>How to compare what models learn, whether they converge, and how to translate between their latent spaces</p>
+    </div>
+  </div>
+  <div class="book-body">
+    {% assign rep_overview = rep_posts | where_exp: "p", "p.is_overview" | first %}
+    {% if rep_overview %}
+    <a class="blog-overview-card" href="{{ rep_overview.url | relative_url }}">
+      <span class="overview-label">Start Here · Overview</span>
+      <h3>{{ rep_overview.title }}</h3>
+      <p>{{ rep_overview.excerpt | strip_html | truncate: 210 }}</p>
+      <div class="blog-meta">
+        <span class="blog-read-badge">📖 {{ rep_overview.read_mins | default: "5" }} min read</span>
+        <span>31 papers, from CKA and CLIP to the Platonic Representation Hypothesis</span>
+      </div>
+    </a>
+    {% endif %}
+    {% for section in site.data.mlblogposts["representation-learning"].sections %}
+      {% assign items = rep_posts | where: "subsection", section[0] %}
+      {% if items.size > 0 %}
+      <div class="subsection-label" data-section="{{ section[0] }}">🧬 {{ section[1].label }}</div>
+      <div class="chapters-grid">
+        {% for post in items %}{% unless post.is_overview %}
+        <a class="chapter-card" href="{{ post.url | relative_url }}">
+          <span class="ch-icon">{{ post.icon | default: "📄" }}</span>
+          <h4>{{ post.title }}</h4>
+          <p>{{ post.excerpt | strip_html | truncate: 105 }}</p>
+          <div class="ch-meta">
+            <span class="ch-time">⏱ {{ post.read_mins | default: "5" }} min</span>
+            {% for tag in post.tags limit:2 %}<span class="ch-tag">{{ tag }}</span>{% endfor %}
+          </div>
+        </a>
+        {% endunless %}{% endfor %}
+      </div>
+      {% endif %}
     {% endfor %}
   </div>
 </div>

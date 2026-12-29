@@ -710,3 +710,363 @@ arxiv-2611-04670v2:
   image: /images/blog/papers/arxiv-2611-04670v2.png
   width: 1100
   height: 1424
+arxiv-2105-04906:
+  title: 'VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning'
+  authors: Adrien Bardes, Jean Ponce, Yann LeCun
+  source: https://arxiv.org/abs/2105.04906
+  pdf: https://arxiv.org/pdf/2105.04906
+  image: /images/blog/papers/arxiv-2105-04906.png
+  width: 1100
+  height: 1424
+arxiv-2510-05949:
+  title: 'Gaussian Embeddings: How JEPAs Secretly Learn Your Data Density'
+  authors: Randall Balestriero, Nicolas Ballas, Mike Rabbat, Yann LeCun
+  source: https://arxiv.org/abs/2510.05949
+  pdf: https://arxiv.org/pdf/2510.05949
+  image: /images/blog/papers/arxiv-2510-05949.png
+  width: 1100
+  height: 1424
+arxiv-2602-01456:
+  title: 'Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations'
+  authors: Yilun Kuang, Yash Dagade, Tim G. J. Rudner, Randall Balestriero, Yann LeCun
+  source: https://arxiv.org/abs/2602.01456
+  pdf: https://arxiv.org/pdf/2602.01456
+  image: /images/blog/papers/arxiv-2602-01456.png
+  width: 1100
+  height: 1424
+arxiv-2612-16728:
+  title: Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction
+  authors: Adarsh Kappiyath, Xiatian Zhu, Lu Yin
+  source: https://arxiv.org/abs/2612.16728
+  pdf: https://arxiv.org/pdf/2612.16728
+  image: /images/blog/papers/arxiv-2612-16728.png
+  width: 1100
+  height: 1424
+arxiv-2309-16014:
+  title: Graph-level Representation Learning with Joint-Embedding Predictive Architectures
+  authors: Geri Skenderi, Hang Li, Jiliang Tang, Marco Cristani
+  source: https://arxiv.org/abs/2309.16014
+  pdf: https://arxiv.org/pdf/2309.16014
+  image: /images/blog/papers/arxiv-2309-16014.png
+  width: 1100
+  height: 1424
+arxiv-2404-16432:
+  title: 'Point-JEPA: A Joint Embedding Predictive Architecture for Self-Supervised Learning on Point Cloud'
+  authors: Ayumu Saito, Prachi Kudeshia, Jiju Poovvancheri
+  source: https://arxiv.org/abs/2404.16432
+  pdf: https://arxiv.org/pdf/2404.16432
+  image: /images/blog/papers/arxiv-2404-16432.png
+  width: 1100
+  height: 1424
+arxiv-2607-00958:
+  title: 'LeNEPA: No-Augmentation Next-Latent Prediction for Time-Series Representation Learning'
+  authors: Alexander Chemeris, Ming Jin, Randall Balestriero
+  source: https://arxiv.org/abs/2607.00958
+  pdf: https://arxiv.org/pdf/2607.00958
+  image: /images/blog/papers/arxiv-2607-00958.png
+  width: 1100
+  height: 1424
+arxiv-2311-15830:
+  title: 'A-JEPA: Joint-Embedding Predictive Architecture Can Listen'
+  authors: Zhengcong Fei, Mingyuan Fan, Junshi Huang
+  source: https://arxiv.org/abs/2311.15830
+  pdf: https://arxiv.org/pdf/2311.15830
+  image: /images/blog/papers/arxiv-2311-15830.png
+  width: 1100
+  height: 1424
+arxiv-2611-41696:
+  title: 'Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data'
+  authors: Randall Balestriero, Yann LeCun
+  source: https://arxiv.org/abs/2611.41696
+  pdf: https://arxiv.org/pdf/2611.41696
+  image: /images/blog/papers/arxiv-2611-41696.png
+  width: 1100
+  height: 1424
+arxiv-2411-04983:
+  title: 'DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning'
+  authors: Gaoyue Zhou, Hengkai Pan, Yann LeCun, Lerrel Pinto
+  source: https://arxiv.org/abs/2411.04983
+  pdf: https://arxiv.org/pdf/2411.04983
+  image: /images/blog/papers/arxiv-2411-04983.png
+  width: 1100
+  height: 1424
+arxiv-2608-27395:
+  title: 'LeVJEPA: Efficient & Scalable Video Pretraining without the Heuristics'
+  authors: Lukas Kuhn, Lucas Maes, Giuseppe Serra, Quentin Le Lidec, Yann LeCun, Randall Balestriero, Florian Buettner
+  source: https://arxiv.org/abs/2608.27395
+  pdf: https://arxiv.org/pdf/2608.27395
+  image: /images/blog/papers/arxiv-2608-27395.png
+  width: 1100
+  height: 1424
+arxiv-2612-06223:
+  title: 'Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning'
+  authors: Andy Zeyi Liu, Haoran Sun, Yagiz Devre, Lukas Kuhn, Michael Li, Lucas Maes, Lucas Baker, Randall Balestriero, John Sous
+  source: https://arxiv.org/abs/2612.06223
+  pdf: https://arxiv.org/pdf/2612.06223
+  image: /images/blog/papers/arxiv-2612-06223.png
+  width: 1100
+  height: 1424
+arxiv-2611-24778:
+  title: 'Counterfactual World Models: JEPAs That Reason About "What If"'
+  authors: Randall Balestriero, Yann LeCun, Kerda Varaku
+  source: https://arxiv.org/abs/2611.24778
+  pdf: https://arxiv.org/pdf/2611.24778
+  image: /images/blog/papers/arxiv-2611-24778.png
+  width: 1100
+  height: 1556
+arxiv-2602-03604:
+  title: A Lightweight Library for Energy-Based Joint-Embedding Predictive Architectures
+  authors: Basile Terver, Randall Balestriero, Megi Dervishi, David Fan, Quentin Garrido, Tushar Nagarajan, Koustuv Sinha, Wancong Zhang, Mike Rabbat, Yann LeCun, Amir Bar
+  source: https://arxiv.org/abs/2602.03604
+  pdf: https://arxiv.org/pdf/2602.03604
+  image: /images/blog/papers/arxiv-2602-03604.png
+  width: 1100
+  height: 1424
+arxiv-2602-08968:
+  title: 'stable-worldmodel-v1: Reproducible World Modeling Research and Evaluation'
+  authors: Lucas Maes, Quentin Le Lidec, Dan Haramati, Nassim Massaudi, Damien Scieur, Yann LeCun, Randall Balestriero
+  source: https://arxiv.org/abs/2602.08968
+  pdf: https://arxiv.org/pdf/2602.08968
+  image: /images/blog/papers/arxiv-2602-08968.png
+  width: 1100
+  height: 1424
+arxiv-2305-06329:
+  title: 'Similarity of Neural Network Models: A Survey of Functional and Representational Measures'
+  authors: Max Klabunde, Tobias Schumacher, Markus Strohmaier, Florian Lemmerich
+  source: https://arxiv.org/abs/2305.06329
+  pdf: https://arxiv.org/pdf/2305.06329
+  image: /images/blog/papers/arxiv-2305-06329.png
+  width: 1100
+  height: 1424
+arxiv-1905-00414:
+  title: Similarity of Neural Network Representations Revisited
+  authors: Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton
+  source: https://arxiv.org/abs/1905.00414
+  pdf: https://arxiv.org/pdf/1905.00414
+  image: /images/blog/papers/arxiv-1905-00414.png
+  width: 1100
+  height: 1424
+arxiv-2106-07682:
+  title: Revisiting Model Stitching to Compare Neural Representations
+  authors: Yamini Bansal, Preetum Nakkiran, Boaz Barak
+  source: https://arxiv.org/abs/2106.07682
+  pdf: https://arxiv.org/pdf/2106.07682
+  image: /images/blog/papers/arxiv-2106-07682.png
+  width: 1100
+  height: 1424
+arxiv-2110-14739:
+  title: Generalized Shape Metrics on Neural Representations
+  authors: Alex H. Williams, Erin Kunz, Simon Kornblith, Scott W. Linderman
+  source: https://arxiv.org/abs/2110.14739
+  pdf: https://arxiv.org/pdf/2110.14739
+  image: /images/blog/papers/arxiv-2110-14739.png
+  width: 1100
+  height: 1424
+arxiv-2405-07987:
+  title: The Platonic Representation Hypothesis
+  authors: Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola
+  source: https://arxiv.org/abs/2405.07987
+  pdf: https://arxiv.org/pdf/2405.07987
+  image: /images/blog/papers/arxiv-2405-07987.png
+  width: 1100
+  height: 1424
+paper-vision-language-alignment:
+  title: 'Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models'
+  authors: Zoe Wanying He, Sean Trott, Meenakshi Khosla
+  source: https://aclanthology.org/2025.emnlp-main.1806/
+  pdf: https://aclanthology.org/2025.emnlp-main.1806/
+  image: /images/blog/papers/paper-vision-language-alignment.png
+  width: 1100
+  height: 1556
+arxiv-2602-14486:
+  title: 'Revisiting the Platonic Representation Hypothesis: An Aristotelian View'
+  authors: Fabian Gröger, Shuo Wen, Maria Brbić
+  source: https://arxiv.org/abs/2602.14486
+  pdf: https://arxiv.org/pdf/2602.14486
+  image: /images/blog/papers/arxiv-2602-14486.png
+  width: 1100
+  height: 1424
+arxiv-2604-18572:
+  title: 'Back into Plato''s Cave: Examining Cross-modal Representational Convergence at Scale'
+  authors: A. Sophia Koepke, Daniil Zverev, Shiry Ginosar, Alexei A. Efros
+  source: https://arxiv.org/abs/2604.18572
+  pdf: https://arxiv.org/pdf/2604.18572
+  image: /images/blog/papers/arxiv-2604-18572.png
+  width: 1100
+  height: 1424
+arxiv-2611-12869:
+  title: Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis
+  authors: Julia Herbst, Simon Roschmann, Quentin Bouniot, Zeynep Akata
+  source: https://arxiv.org/abs/2611.12869
+  pdf: https://arxiv.org/pdf/2611.12869
+  image: /images/blog/papers/arxiv-2611-12869.png
+  width: 1100
+  height: 1424
+arxiv-2611-37526:
+  title: 'Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment'
+  authors: Fatih Kutlu
+  source: https://arxiv.org/abs/2611.37526
+  pdf: https://arxiv.org/pdf/2611.37526
+  image: /images/blog/papers/arxiv-2611-37526.png
+  width: 1100
+  height: 1556
+arxiv-2610-20286:
+  title: 'From Plato to Aristotle: Toward a General Theory of Representation Hypotheses'
+  authors: Dai Shi, Andi Han, Xiaoyu Li, Luke Thompson, José Miguel Hernández-Lobato
+  source: https://arxiv.org/abs/2610.20286
+  pdf: https://arxiv.org/pdf/2610.20286
+  image: /images/blog/papers/arxiv-2610-20286.png
+  width: 1100
+  height: 1424
+arxiv-2609-24209:
+  title: Displacement Geometry Captures Platonic Shared Reality Across Models and Modalities
+  authors: Chenming Shang, Yujin Tang, Jun Jie Ou Yang, Ruize Xu, Adam Breuer, Nikhil Singh
+  source: https://arxiv.org/abs/2609.24209
+  pdf: https://arxiv.org/pdf/2609.24209
+  image: /images/blog/papers/arxiv-2609-24209.png
+  width: 1100
+  height: 1424
+arxiv-2609-27252:
+  title: What Converges in the Platonic Representation Hypothesis? Structure over Geometry
+  authors: Junwon You, Mihyun Jang, Sangwoo Mo, Jae-Hun Jung
+  source: https://arxiv.org/abs/2609.27252
+  pdf: https://arxiv.org/pdf/2609.27252
+  image: /images/blog/papers/arxiv-2609-27252.png
+  width: 1100
+  height: 1424
+arxiv-2612-08354:
+  title: What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment
+  authors: Fatih Kutlu
+  source: https://arxiv.org/abs/2612.08354
+  pdf: https://arxiv.org/pdf/2612.08354
+  image: /images/blog/papers/arxiv-2612-08354.png
+  width: 1100
+  height: 1556
+arxiv-2209-15430:
+  title: Relative Representations Enable Zero-Shot Latent Space Communication
+  authors: Luca Moschella, Valentino Maiorca, Marco Fumero, Antonio Norelli, Francesco Locatello, Emanuele Rodolà
+  source: https://arxiv.org/abs/2209.15430
+  pdf: https://arxiv.org/pdf/2209.15430
+  image: /images/blog/papers/arxiv-2209-15430.png
+  width: 1100
+  height: 1424
+arxiv-2210-01738:
+  title: 'ASIF: Coupled Data Turns Unimodal Models to Multimodal without Training'
+  authors: Antonio Norelli, Marco Fumero, Valentino Maiorca, Luca Moschella, Emanuele Rodolà, Francesco Locatello
+  source: https://arxiv.org/abs/2210.01738
+  pdf: https://arxiv.org/pdf/2210.01738
+  image: /images/blog/papers/arxiv-2210-01738.png
+  width: 1100
+  height: 1424
+arxiv-2406-15057:
+  title: Latent Space Translation via Inverse Relative Projection
+  authors: Valentino Maiorca, Luca Moschella, Marco Fumero, Francesco Locatello, Emanuele Rodolà
+  source: https://arxiv.org/abs/2406.15057
+  pdf: https://arxiv.org/pdf/2406.15057
+  image: /images/blog/papers/arxiv-2406-15057.png
+  width: 1100
+  height: 1424
+arxiv-2610-09411:
+  title: 'Shared Geometry as a Rosetta Stone: Cross-Modal Alignment Without Paired Data'
+  authors: Dominik Schnaus, Thomas Dagès, Daniel Cremers, Xi Wang, Phillip Isola
+  source: https://arxiv.org/abs/2610.09411
+  pdf: https://arxiv.org/pdf/2610.09411
+  image: /images/blog/papers/arxiv-2610-09411.png
+  width: 1100
+  height: 1424
+arxiv-2610-39302:
+  title: Proving and Improving the Platonic Representation Hypothesis with JEPAs
+  authors: Randall Balestriero, Yann LeCun
+  source: https://arxiv.org/abs/2610.39302
+  pdf: https://arxiv.org/pdf/2610.39302
+  image: /images/blog/papers/arxiv-2610-39302.png
+  width: 1100
+  height: 1424
+arxiv-2612-09518:
+  title: On Approximating Universal Representations with Local Orthogonal Atlases
+  authors: Alex Junho Lee
+  source: https://arxiv.org/abs/2612.09518
+  pdf: https://arxiv.org/pdf/2612.09518
+  image: /images/blog/papers/arxiv-2612-09518.png
+  width: 1100
+  height: 1424
+arxiv-2005-10242:
+  title: Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere
+  authors: Tongzhou Wang, Phillip Isola
+  source: https://arxiv.org/abs/2005.10242
+  pdf: https://arxiv.org/pdf/2005.10242
+  image: /images/blog/papers/arxiv-2005-10242.png
+  width: 1100
+  height: 1424
+arxiv-2007-00810:
+  title: On Linear Identifiability of Learned Representations
+  authors: Geoffrey Roeder, Luke Metz, Diederik P. Kingma
+  source: https://arxiv.org/abs/2007.00810
+  pdf: https://arxiv.org/pdf/2007.00810
+  image: /images/blog/papers/arxiv-2007-00810.png
+  width: 1100
+  height: 1424
+arxiv-2102-08850:
+  title: Contrastive Learning Inverts the Data Generating Process
+  authors: Roland S. Zimmermann, Yash Sharma, Steffen Schneider, Matthias Bethge, Wieland Brendel
+  source: https://arxiv.org/abs/2102.08850
+  pdf: https://arxiv.org/pdf/2102.08850
+  image: /images/blog/papers/arxiv-2102-08850.png
+  width: 1100
+  height: 1424
+arxiv-2301-11990:
+  title: Alignment with human representations supports robust few-shot learning
+  authors: Ilia Sucholutsky, Thomas L. Griffiths
+  source: https://arxiv.org/abs/2301.11990
+  pdf: https://arxiv.org/pdf/2301.11990
+  image: /images/blog/papers/arxiv-2301-11990.png
+  width: 1100
+  height: 1424
+arxiv-2612-09309:
+  title: 'All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis'
+  authors: David Litman, Terrence J. Sejnowski
+  source: https://arxiv.org/abs/2612.09309
+  pdf: https://arxiv.org/pdf/2612.09309
+  image: /images/blog/papers/arxiv-2612-09309.png
+  width: 1100
+  height: 1424
+arxiv-2612-11262:
+  title: Universality in LLM Representations
+  authors: Santiago Acevedo, Giulio Biroli, Alessandro Laio, Marco Baroni
+  source: https://arxiv.org/abs/2612.11262
+  pdf: https://arxiv.org/pdf/2612.11262
+  image: /images/blog/papers/arxiv-2612-11262.png
+  width: 1100
+  height: 1424
+arxiv-2512-05349:
+  title: Platonic representation of foundation machine learning interatomic potentials
+  authors: Zhenzhu Li, Aron Walsh
+  source: https://arxiv.org/abs/2512.05349
+  pdf: https://arxiv.org/pdf/2512.05349
+  image: /images/blog/papers/arxiv-2512-05349.png
+  width: 1100
+  height: 1424
+arxiv-2605-23315:
+  title: 'Convergence Without Understanding: When Language Models Agree on Representations but Disagree on Reasoning'
+  authors: Muhammad Usama, Dong Eui Chang
+  source: https://arxiv.org/abs/2605.23315
+  pdf: https://arxiv.org/pdf/2605.23315
+  image: /images/blog/papers/arxiv-2605-23315.png
+  width: 1100
+  height: 1424
+arxiv-2603-12228:
+  title: 'Neural Thickets: Diverse Task Experts Are Dense Around Pretrained Weights'
+  authors: Yulu Gan, Phillip Isola
+  source: https://arxiv.org/abs/2603.12228
+  pdf: https://arxiv.org/pdf/2603.12228
+  image: /images/blog/papers/arxiv-2603-12228.png
+  width: 1100
+  height: 1424
+arxiv-2602-16584:
+  title: 'The Representational Alignment Hypothesis: Evidence for and Consequences of Invariant Semantic Structure Across Embedding Modalities'
+  authors: Akhil Ramidi, Kevin Scharp
+  source: https://arxiv.org/abs/2602.16584
+  pdf: https://arxiv.org/pdf/2602.16584
+  image: /images/blog/papers/arxiv-2602-16584.png
+  width: 1100
+  height: 1506
